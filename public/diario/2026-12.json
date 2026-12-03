@@ -1,0 +1,99 @@
+{
+  "_version": "public-2.0",
+  "_exportDate": "2026-12-03T09:19:13.267Z",
+  "tipo": "diario_mese",
+  "mese": "2026-12",
+  "count": 5,
+  "entries": [
+    {
+      "id": 1796223776055,
+      "ts": 1796223776055,
+      "data": "02/12/2026",
+      "ora": "10:02",
+      "paese": "Peru",
+      "km": "6227.9",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -9.05044624377829,
+        "lon": -77.58910542941703
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1796223776055.jpg",
+      "foto": null
+    },
+    {
+      "id": 1796221339313,
+      "ts": 1796221339313,
+      "data": "02/12/2026",
+      "ora": "09:22",
+      "paese": "Peru",
+      "km": "6227.9",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -9.048551504287792,
+        "lon": -77.58759213140065
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1796221339313.jpg",
+      "foto": null
+    },
+    {
+      "id": 1796219083720,
+      "ts": 1796219083720,
+      "data": "02/12/2026",
+      "ora": "08:44",
+      "paese": "Peru",
+      "km": "6227.9",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -9.047018551472425,
+        "lon": -77.58655193937189
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1796219083720.jpg",
+      "foto": null
+    },
+    {
+      "id": 1796219083719,
+      "ts": 1796219083719,
+      "data": "02/12/2026",
+      "ora": "08:44",
+      "paese": "Peru",
+      "km": "6227.9",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -9.047018551472425,
+        "lon": -77.58655193937189
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1796219083719.jpg",
+      "foto": null
+    },
+    {
+      "id": 1796148202828,
+      "ts": 1796148202828,
+      "data": "01/12/2026",
+      "ora": "13:03",
+      "paese": "Peru",
+      "km": "6227.9",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -9.033859391169065,
+        "lon": -77.54722499138983
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1796148202828.jpg",
+      "foto": null
+    }
+  ]
+}
