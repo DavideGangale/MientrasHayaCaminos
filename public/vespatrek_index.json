@@ -1,6 +1,6 @@
 {
   "_version": "public-2.0",
-  "_exportDate": "2026-12-10T16:27:45.843Z",
+  "_exportDate": "2026-12-10T16:31:52.872Z",
   "titolo": "Mientras Haya Caminos",
   "paeseAttuale": "Peru",
   "diarioTagsPreset": [
@@ -26,8 +26,8 @@
     "Animali"
   ],
   "stats": {
-    "kmTotali": 6301.2,
-    "benzinaUsataLitri": 225.04,
+    "kmTotali": 6599.6,
+    "benzinaUsataLitri": 269.16,
     "olioTotaleLitri": 5.636,
     "spesaBenzinaUsd": 332.68,
     "spesaOlioUsd": 80.65,
@@ -41,7 +41,7 @@
       "path": "public/paesi/colombia.json",
       "stats": {
         "km": 2549.0800000000004,
-        "benzina": 91.03741560337716,
+        "benzina": 103.96241784350568,
         "spesaBenzinaUsd": 138.82999999999998,
         "olioMl": 2100,
         "spesaOlioUsd": 34.14,
@@ -55,7 +55,7 @@
       "path": "public/paesi/ecuador.json",
       "stats": {
         "km": 2220.0399999999995,
-        "benzina": 79.28613622802004,
+        "benzina": 90.54275507606519,
         "spesaBenzinaUsd": 75.34,
         "olioMl": 1823,
         "spesaOlioUsd": 29.230000000000004,
@@ -68,8 +68,8 @@
       "slug": "peru",
       "path": "public/paesi/peru.json",
       "stats": {
-        "km": 1532.0799999999997,
-        "benzina": 54.716448168602795,
+        "km": 1830.4499999999996,
+        "benzina": 74.65360355173038,
         "spesaBenzinaUsd": 118.51,
         "olioMl": 1713,
         "spesaOlioUsd": 17.279999999999998,
