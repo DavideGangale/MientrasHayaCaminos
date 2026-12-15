@@ -1,10 +1,46 @@
 {
   "_version": "public-2.0",
-  "_exportDate": "2026-12-10T16:31:52.815Z",
+  "_exportDate": "2026-12-15T11:26:33.031Z",
   "tipo": "diario_mese",
   "mese": "2026-12",
-  "count": 5,
+  "count": 7,
   "entries": [
+    {
+      "id": 1797087285545,
+      "ts": 1797087285545,
+      "data": "12/12/2026",
+      "ora": "09:54",
+      "paese": "Peru",
+      "km": "7033.6",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -10.14612292450412,
+        "lon": -77.49598229624809
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1797087285545.jpg",
+      "foto": null
+    },
+    {
+      "id": 1797010704966,
+      "ts": 1797010704966,
+      "data": "11/12/2026",
+      "ora": "12:38",
+      "paese": "Peru",
+      "km": "7033.6",
+      "testo": "",
+      "tags": [],
+      "geo": {
+        "lat": -9.85316032079022,
+        "lon": -77.40510125651714
+      },
+      "videoUrl": null,
+      "videoPlanned": false,
+      "fotoUrl": "https://raw.githubusercontent.com/DavideGangale/MientrasHayaCaminos/main/public/photos/inbox_1797010704966.jpg",
+      "foto": null
+    },
     {
       "id": 1796223776055,
       "ts": 1796223776055,
