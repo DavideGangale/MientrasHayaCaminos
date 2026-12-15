@@ -1,6 +1,6 @@
 {
   "_version": "public-2.0",
-  "_exportDate": "2026-12-15T13:54:19.399Z",
+  "_exportDate": "2026-12-15T13:56:44.767Z",
   "titolo": "Mientras Haya Caminos",
   "paeseAttuale": "Peru",
   "diarioTagsPreset": [
@@ -28,9 +28,9 @@
   "stats": {
     "kmTotali": 7033.6,
     "benzinaUsataLitri": 284.53,
-    "olioTotaleLitri": 5.946,
+    "olioTotaleLitri": 6.044,
     "spesaBenzinaUsd": 341.93,
-    "spesaOlioUsd": 82.86,
+    "spesaOlioUsd": 83.56,
     "spesaRicambiUsd": 0,
     "spesaManodoperaUsd": 0
   },
@@ -71,8 +71,8 @@
         "km": 2264.4900000000002,
         "benzina": 91.6053428827343,
         "spesaBenzinaUsd": 127.76,
-        "olioMl": 2023,
-        "spesaOlioUsd": 19.49,
+        "olioMl": 2121,
+        "spesaOlioUsd": 20.189999999999998,
         "spesaRicambiUsd": 0,
         "spesaManodoperaUsd": 0
       }
