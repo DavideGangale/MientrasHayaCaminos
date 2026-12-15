@@ -1,12 +1,12 @@
 {
   "_version": "public-2.0",
-  "_exportDate": "2026-12-10T16:31:52.856Z",
+  "_exportDate": "2026-12-15T13:54:19.382Z",
   "tipo": "paese",
   "paese": "Ecuador",
   "slug": "ecuador",
   "stats": {
     "km": 2220.0399999999995,
-    "benzina": 90.54275507606519,
+    "benzina": 89.80720842811644,
     "olioMl": 1823,
     "spesaBenzinaUsd": 75.34,
     "spesaOlioUsd": 29.230000000000004,
