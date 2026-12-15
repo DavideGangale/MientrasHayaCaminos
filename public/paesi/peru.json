@@ -1,15 +1,15 @@
 {
   "_version": "public-2.0",
-  "_exportDate": "2026-12-15T13:54:19.399Z",
+  "_exportDate": "2026-12-15T13:56:44.767Z",
   "tipo": "paese",
   "paese": "Peru",
   "slug": "peru",
   "stats": {
     "km": 2264.4900000000002,
     "benzina": 91.6053428827343,
-    "olioMl": 2023,
+    "olioMl": 2121,
     "spesaBenzinaUsd": 127.76,
-    "spesaOlioUsd": 19.49,
+    "spesaOlioUsd": 20.189999999999998,
     "spesaRicambiUsd": 0,
     "spesaManodoperaUsd": 0
   },
@@ -102098,26 +102098,6 @@
     }
   ],
   "rifornimenti": [
-    {
-      "id": 1797115070899,
-      "ts": 1797115070899,
-      "data": "12/12/2026",
-      "ora": "17:37",
-      "paese": "Peru",
-      "luogo": "N/D",
-      "km": "6946.3",
-      "qta": "4.16",
-      "dest": "Vespa",
-      "mix": "2%",
-      "prezzoUnit": "4.803",
-      "costoBenzLocal": "20.00",
-      "costoBenzUsd": "5.78",
-      "costoOlio": "0.59",
-      "geo": {
-        "lat": -11.4800917,
-        "lon": -77.3082167
-      }
-    },
     {
       "id": 1797092438976,
       "ts": 1797092438976,
